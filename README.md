@@ -4,7 +4,7 @@
 
 > 📦 收录于 [rooted-modules](https://github.com/buliugu-labs/rooted-modules) —— Android root 模块合集索引
 
-**一句话**：去掉 HyperOS/MIUI 安装器（`com.miui.packageinstaller`）那条"检测到涉诈风险应用……已禁止安装！"的硬拦截——安装按钮不再消失，走回正常"安全提醒 → 仍然安装"流程。Vector/Xposed 模块，作用域仅限安装器进程，不碰任何系统组件。
+**省流**：去掉 HyperOS/MIUI 安装器（`com.miui.packageinstaller`）那条"检测到涉诈风险应用……已禁止安装！"的硬拦截——安装按钮不再消失，走回正常"安全提醒 → 仍然安装"流程。Vector/Xposed 模块，作用域仅限安装器进程，不碰任何系统组件。
 
 ## 背景
 
