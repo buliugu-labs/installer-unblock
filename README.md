@@ -35,7 +35,8 @@ adb shell am force-stop com.miui.packageinstaller
 ## 验证
 
 - Xiaomi 13 Pro（HyperOS 4 / Android 17），安装器 5.5.9.0.0-20261119
-- 靶子 FlClash 0.9.7：拦截页消失 → 正常"安全提醒/未验证应用提醒"弹窗 → "仍然安装" → **完成**
+- Xiaomi Pad 7 Pro（P7P），安装器 5.5.9.0.2-20261208P：基线同样拦截（只剩取消安装）；装模块后拦截页消失、"继续安装"按钮回归——5.5.9.x 两条 build 混淆名一致，钩子全命中
+- 靶子 FlClash 0.9.7（13P 实测端到端）：拦截页消失 → 正常"安全提醒/未验证应用提醒"弹窗 → "仍然安装" → **完成**
 - 调查期间禁用过的系统组件（guardprovider 扫描服务、securitycenter 反诈服务与 provider）已全部恢复启用，仅靠本模块即生效
 
 ## 局限
